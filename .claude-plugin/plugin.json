@@ -1,0 +1,19 @@
+{
+  "name": "aide",
+  "version": "1.2.3",
+  "description": "Work your customer service queue from Claude across web chat, email, WhatsApp, Instagram, Messenger and your helpdesk, look up Shopify orders, and set up, test and improve Aide's AI agent, which learns from your team's replies automatically. Acting as you within your Aide role, its tools can send replies and emails to customers, publish the agent, its procedures and articles, delete records such as articles and procedures (never conversations), refund or cancel orders and start or change your Aide plan, and change teammates' access.",
+  "author": {
+    "name": "Aide Superintelligence Corporation",
+    "email": "support@aide.app",
+    "url": "https://aide.app"
+  },
+  "homepage": "https://aide.app",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.aide.app/developers/mcp-server",
+  "supportUrl": "https://aide.app/support",
+  "privacyPolicyUrl": "https://aide.app/privacy",
+  "termsOfServiceUrl": "https://aide.app/terms",
+  "repository": "https://github.com/aideapp/aide-claude-plugin",
+  "license": "MIT",
+  "keywords": ["helpdesk", "customer service", "customer support", "shopify", "mcp", "ai agent", "whatsapp", "instagram"]
+}

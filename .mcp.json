@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aide": {
+      "type": "http",
+      "url": "https://app-api.aide.app/mcp"
+    }
+  }
+}
